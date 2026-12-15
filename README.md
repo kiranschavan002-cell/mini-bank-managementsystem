@@ -72,3 +72,26 @@ Developed as a college mini project to understand practical implementation of Da
 Project: Mini Bank Management System
 Language: C
 Category: College Mini Project / DSA
+
+
+---
+
+## Project Screenshots
+
+### Demo Output 1
+![Demo 1](screenshots/demo_output_01.png)
+
+### Demo Output 2
+![Demo 2](screenshots/demo_output_02.png)
+
+### Demo Output 3
+![Demo 3](screenshots/demo_output_03.png)
+
+### Demo Output 4
+![Demo 4](screenshots/demo_output_04.png)
+
+### Demo Output 5
+![Demo 5](screenshots/demo_output_05.png)
+
+### Demo Output 6
+![Demo 6](screenshots/demo_output_06.png)
