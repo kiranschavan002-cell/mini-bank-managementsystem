@@ -51,6 +51,23 @@ OnlineGDB: Copy the C source code and run it using the C compiler.
 
 To understand and implement data structures and file handling concepts through a practical banking application.
 
+🚀 Future Improvements
+
+- Real-time SMS OTP Verification
+- Password Hashing and Security PIN
+- Forgot Password and Account Recovery
+- Mobile Number Verification
+- Enhanced Transaction Security
+- Improved User Interface
+- Admin Approval System
+- Better Data Management
+
+🔮 Future Scope
+
+The project can be extended into a more advanced banking application with improved security, authentication and account management features.
+
+
+
 👨‍💻 Author
 
 Developed as a C Programming and DSA Mini Project.
