@@ -1,3 +1,12 @@
+"Language" (https://img.shields.io/badge/Language-C-blue)
+"Project" (https://img.shields.io/badge/Project-Bank%20Management%20System-green)
+"License" (https://img.shields.io/badge/License-MIT-yellow)
+"Status" (https://img.shields.io/badge/Status-Completed-success)
+
+🏦 Bank Management System in C
+
+
+
 🏦 Bank Management System in C
 
 A console-based Bank Management System developed using the C programming language as a DSA mini project.
