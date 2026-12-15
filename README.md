@@ -1,80 +1,59 @@
-🏦 Mini Bank Management System
+🏦 Bank Management System in C
 
-A console-based Bank Management System developed using C Programming Language and Data Structures.
+A console-based Bank Management System developed using the C programming language as a DSA mini project.
 
-This project simulates basic banking operations with account management, transaction processing, login security and file handling.
+📌 Project Overview
 
-🚀 Features
+This project simulates basic banking operations such as account creation, login, deposits, withdrawals, money transfers and transaction history.
 
-- Create New Bank Account
-- Customer Login with simulated Mobile OTP
+✨ Features
+
+- Create Bank Account
+- User Login
 - Deposit Money
 - Withdraw Money
-- Check Account Balance
 - Transfer Money
+- Check Account Balance
 - Transaction History
-- Forgot Username
-- Forgot Password
-- Account Recovery
-- Security PIN Verification
-- Simulated Face Verification
-- Admin Approval for Account Recovery
-- Automatic Date and Time
-- File-Based Data Storage
+- File Handling for Data Storage
 
-💻 Data Structures Used
-
-Data Structure| Purpose
-Array| Store bank accounts
-Singly Linked List| Store transaction history
-Stack| Maintain recent system actions
-Circular Queue| Process fund transfer requests
-File Handling| Save account and transaction data
-
-🛠️ Technologies
+🛠️ Technologies Used
 
 - C Programming
 - Data Structures and Algorithms
+- Arrays
+- Linked Lists
+- Stack
+- Circular Queue
 - File Handling
-- GCC Compiler
+
+📸 Project Screenshots
+
+Screenshots demonstrating the working of the Bank Management System are available in the "screenshots" folder.
 
 ▶️ How to Run
 
-1. Download the C source file.
-2. Open it in VS Code or OnlineGDB.
-3. Select C language.
-4. Compile and run the program.
-5. Follow the console menu.
+1. Download or clone this repository.
+2. Open the project in VS Code.
+3. Compile the C program:
 
-🔐 Security Information
+gcc mini_bank_management_system.c -o bank
 
-- Demonstration password hashing
-- Simulated mobile OTP
-- Security PIN verification
-- Hidden recovery password
-- Simulated face verification
-- Admin approval process
+4. Run the program:
 
-Note: OTP and face verification are simulated in this version. Real Twilio SMS OTP integration is planned for a future upgrade. This is an educational project, not production banking software.
+Windows:
 
-📂 Project Files
+bank.exe
 
-- "mini_bank_management_system.c" – Main C program
-- ".gitignore" – Excludes local data and executable files
-- "README.md" – Project documentation
+OnlineGDB: Copy the C source code and run it using the C compiler.
 
-👨‍💻 Project Purpose
+🎯 Project Objective
 
-Developed as a college mini project to understand practical implementation of Data Structures and C Programming concepts.
+To understand and implement data structures and file handling concepts through a practical banking application.
 
----
+👨‍💻 Author
 
-Project: Mini Bank Management System
-Language: C
-Category: College Mini Project / DSA
-
-
----
+Developed as a C Programming and DSA Mini Project.
 
 ## Project Screenshots
 
