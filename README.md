@@ -74,3 +74,19 @@ Developed as a C Programming and DSA Mini Project.
 
 ### Demo Output 6
 ![Demo 6](screenshots/demo_output_06.png)
+
+📂 Project Folder Structure
+
+Bank-Management-System/
+│
+├── mini_bank_management_system.c
+├── bank_data.txt
+├── README.md
+│
+└── screenshots/
+    ├── demo_output_01.png
+    ├── demo_output_02.png
+    ├── demo_output_03.png
+    ├── demo_output_04.png
+    ├── demo_output_05.png
+    └── demo_output_06.png
